@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>반납함 옆에서 주운 노트</title>
+<meta name="claude:search" content="제타 플롯 RE:WIND 홍보용 페이지. 2003년 비디오 대여점 반납함 옆에서 주운 낡은 스프링 노트를 실제 종이처럼 넘겨 볼 수 있어요. 손글씨 일기, 줄 그은 말, 붙여 둔 연체료 영수증과 영화표, 예약 메모가 들어 있습니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&family=Nanum+Gothic+Coding:wght@400;700&family=Nanum+Myeongjo:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@kfonts/nanum-handwritting-wa-ildeu@0.2.0/index.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@fontsource/nanum-pen-script@5.3.0/index.css" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--ink:#1f2b5c;--pw:min(430px,46vw);--ph:calc(var(--pw)*1.41);--lh:calc(var(--ph)/19.5)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%}
+body{min-height:100vh;overflow-x:clip;font-family:"Nanum Myeongjo",serif;color:#e9e1d2;
+background:
+ radial-gradient(ellipse 70% 60% at 50% 42%,#6b4a2f00 0,#0000 40%,#000000b0 100%),
+ repeating-linear-gradient(92deg,#3a2718 0 3px,#3f2b1b 3px 7px,#36241673 7px 9px,#40291a 9px 15px),
+ #3b281a;
+display:grid;grid-template-rows:auto 1fr auto;justify-items:center}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle at 50% 30%,#ffd9a01f,#0000 55%);mix-blend-mode:screen}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid #ffcf7a;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+header{padding:22px 16px 6px;text-align:center}
+header p{margin:0;font-size:13px;letter-spacing:.04em;color:#cdbda4b0}
+.stage{display:grid;place-items:center;padding:14px 10px 8px;width:100%}
+.desk{position:relative;perspective:2600px}
+
+/* ---------- cover ---------- */
+.cover{width:var(--pw);height:var(--ph);border:0;padding:0;position:relative;border-radius:4px 10px 10px 4px;
+background:
+ radial-gradient(circle at 92% 6%,#ffffff1a 0 3%,#0000 9%),
+ radial-gradient(ellipse at 10% 95%,#00000055,#0000 45%),
+ linear-gradient(160deg,#2c3c58,#1e2a40 60%,#18223a);
+box-shadow:0 2px 0 #0b111d,0 26px 40px #000000c0,0 6px 10px #00000080,inset 0 0 0 1px #ffffff12,inset -6px 0 14px #00000050;
+transform:rotate(-2.2deg);transition:transform .35s}
+.cover:hover{transform:rotate(-1.4deg) translateY(-3px)}
+.cover::before{content:"";position:absolute;inset:0;border-radius:inherit;opacity:.5;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.1' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E")}
+.coil{position:absolute;left:-9px;top:3%;bottom:3%;width:24px;background:repeating-linear-gradient(180deg,#0000 0 9px,#b9bec7 9px 11px,#e9edf2 11px 13px,#7d838d 13px 15px,#0000 15px 22px);filter:drop-shadow(1px 1px 1px #000a)}
+.label{position:absolute;left:18%;right:14%;top:16%;padding:14px 16px 12px;background:#efe8d6;border-radius:3px;box-shadow:0 1px 2px #0008;color:#55606f;font:700 12px "Nanum Gothic Coding",monospace;text-align:left;transform:rotate(.4deg)}
+.label b{display:block;font-size:22px;letter-spacing:.3em;color:#2c3c58;margin-bottom:10px}
+.label span{display:flex;gap:6px;align-items:end;margin-top:8px}
+.label span i{flex:1;border-bottom:1px solid #8e96a2;height:14px}
+.price{position:absolute;right:9%;bottom:7%;background:#fff;color:#c0392b;font:700 11px "Nanum Gothic Coding",monospace;padding:3px 7px;border-radius:2px;transform:rotate(-6deg);box-shadow:0 1px 2px #0006;opacity:.85}
+.price::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,#0000 30%,#ffffff99 33%,#0000 40%)}
+.scuff{position:absolute;inset:0;border-radius:inherit;background:radial-gradient(ellipse 18% 7% at 70% 78%,#ffffff14,#0000),radial-gradient(ellipse 4% 14% at 97% 40%,#ffffff20,#0000),linear-gradient(90deg,#0000 96%,#ffffff18)}
+.hint{position:absolute;left:0;right:0;bottom:-34px;text-align:center;font-size:13px;color:#d9c9ad;opacity:.8}
+
+/* ---------- open notebook ---------- */
+.book{display:none;position:relative;width:calc(var(--pw)*2);height:var(--ph);transform:rotate(-.8deg)}
+.book.on{display:block}
+.book::before{content:"";position:absolute;inset:6px -8px -14px -8px;border-radius:8px;background:#000;filter:blur(18px);opacity:.75}
+.pg{position:absolute;top:0;width:var(--pw);height:var(--ph);overflow:hidden;background:#f3ecdb;color:var(--ink)}
+.pg.L{left:0;border-radius:6px 1px 1px 6px}
+.pg.R{left:var(--pw);border-radius:1px 6px 6px 1px}
+.paper{position:absolute;inset:0;
+background:
+ radial-gradient(ellipse at 50% 50%,#0000 55%,#c9b48a40 100%),
+ linear-gradient(var(--sd,90deg),#00000026,#0000 9%),
+ repeating-linear-gradient(180deg,#0000 0 calc(var(--lh) - 1px),#9fb3c8 calc(var(--lh) - 1px) var(--lh)),
+ #f3ecdb;
+background-position:0 0,0 0,0 calc(var(--lh)*2.2),0 0;background-repeat:no-repeat,no-repeat,repeat-y,no-repeat;background-size:100% 100%,100% 100%,100% calc(100% - var(--lh)*3.2),100% 100%}
+.paper::after{content:"";position:absolute;inset:0;opacity:.55;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .48 0 0 0 0 .36 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E")}
+.L .paper{--sd:270deg;background-position:0 0,100% 0,0 calc(var(--lh)*2.2),0 0}
+.L .paper{background-image:radial-gradient(ellipse at 50% 50%,#0000 55%,#c9b48a40 100%),linear-gradient(270deg,#0000002e,#0000 9%),repeating-linear-gradient(180deg,#0000 0 calc(var(--lh) - 1px),#9fb3c8 calc(var(--lh) - 1px) var(--lh))}
+.holes{position:absolute;top:2.5%;bottom:2.5%;width:10px;background:radial-gradient(circle at 50% 50%,#3a2a1c 0 3.4px,#0000 4px) 0 0/10px 22px repeat-y}
+.L .holes{right:7px}.R .holes{left:7px}
+.date{position:absolute;top:calc(var(--lh)*1.2 - 14px);right:8%;display:flex;align-items:end;gap:6px;font:400 10px "Nanum Gothic Coding",monospace;letter-spacing:.2em;color:#8fa3b8}
+.date i{display:block;position:relative;width:118px;height:14px;border-bottom:1px solid #a9b8c7}
+.date i span{position:absolute;right:4px;bottom:-4px;font:400 24px "나눔손글씨 와일드","Nanum Pen Script",cursive;letter-spacing:0;color:var(--ink);transform:rotate(-2deg);white-space:nowrap;font-style:normal}
+.pgn{position:absolute;bottom:10px;font:400 10px "Nanum Gothic Coding",monospace;color:#9aa8b6}
+.L .pgn{left:16px}.R .pgn{right:16px}
+.tx{position:absolute;z-index:2;left:12%;right:8%;top:calc(var(--lh)*2.2 - var(--lh)*.78);font:400 calc(var(--lh)*.98)/var(--lh) "나눔손글씨 와일드","Nanum Pen Script",cursive;letter-spacing:-.01em}
+.L .tx{left:12%;right:8%}
+.ln{display:block;min-height:var(--lh);white-space:pre-wrap;transform-origin:0 70%;-webkit-font-smoothing:antialiased}
+.ln.sm{font-size:.78em}
+.ln.pen{color:#5a5f66;text-shadow:none;opacity:.8}
+.ln.red{color:#8f2a2a}
+.ln.dark{color:#141a35}
+.st{position:relative;display:inline-block}.st::after{content:"";position:absolute;left:-3px;right:-4px;top:46%;height:1.8px;border-radius:2px;background:#1f2b5cd9;transform:rotate(-1.2deg)}
+.blot{position:relative;display:inline-block;white-space:nowrap;color:#1f2b5c40}
+.blot::after{content:"";position:absolute;left:-4px;right:-4px;top:12%;bottom:6%;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 20' preserveAspectRatio='none'%3E%3Cpath d='M1 14 L6 4 L10 16 L15 3 L19 15 L24 5 L28 17 L33 3 L37 15 L42 4 L46 16 L51 3 L55 15 L60 5 L64 17 L69 3 L73 15 L78 4 L82 16 L87 3 L91 15 L96 5 L99 13 M2 9 L98 11 M3 12 L97 7' fill='none' stroke='%231c2754' stroke-width='2.6' stroke-linejoin='round' opacity='.92'/%3E%3C/svg%3E") 0 0/100% 100%}
+.ins{position:relative;display:inline-block}
+.ins i{position:absolute;left:0;top:-.62em;font-size:.6em;font-style:normal;white-space:nowrap;transform:rotate(-3deg)}
+/* attachments */
+.att{position:absolute;display:block;filter:drop-shadow(0 2px 2px #0000004d)}
+.tape{position:absolute;width:64px;height:20px;background:#f3e9b8a6;clip-path:polygon(3% 0,97% 4%,100% 30%,96% 52%,100% 78%,97% 100%,2% 96%,0 70%,4% 46%,0 22%);box-shadow:inset 0 0 6px #ffffff66}
+.rcpt{display:block;width:100%;padding:12px 10px 16px;background:linear-gradient(#fbfbf7,#eeede7);color:#333b;font:400 10.5px/1.5 "Nanum Gothic Coding",monospace;clip-path:polygon(0 0,100% 0,100% 96%,95% 100%,90% 96%,85% 100%,80% 96%,75% 100%,70% 96%,65% 100%,60% 96%,55% 100%,50% 96%,45% 100%,40% 96%,35% 100%,30% 96%,25% 100%,20% 96%,15% 100%,10% 96%,5% 100%,0 96%)}
+.rcpt b{display:block;text-align:center;font-size:13px;color:#222c;letter-spacing:.1em}
+.rcpt .r{display:flex;justify-content:space-between}
+.rcpt hr{border:0;border-top:1px dashed #9998;margin:5px 0}
+.rcpt small{display:block;text-align:center;opacity:.7;margin-top:6px}
+.tk{width:100%;display:grid;grid-template-columns:1fr 26%;background:#e7dcc6;color:#3d3326;font:700 10px/1.45 "Nanum Gothic Coding",monospace;border-radius:3px}
+.tk>span{display:block;padding:9px 10px}
+.tk>span+span{border-left:2px dashed #a8987c;display:grid;place-items:center;text-align:center;writing-mode:vertical-rl;letter-spacing:.2em;font-size:9px;color:#7a6a50}
+.tk b{display:block;font-size:13px;letter-spacing:.06em;color:#5c2a2a}
+.tk .seat{display:inline-block;margin-top:4px;padding:1px 5px;border:1px solid #7a6a50;border-radius:2px}
+.pi{display:block;width:100%;aspect-ratio:1;padding:12px 12px;background:linear-gradient(#fff6a6,#f8eb86);color:#26305f;font:400 24px/1.15 "Nanum Pen Script",cursive;box-shadow:0 6px 8px -5px #0007}
+.pi u{text-decoration-color:#c0392b}
+.ring{position:absolute;border-radius:50%;width:150px;height:150px;background:radial-gradient(circle,#0000 0 58%,#8a5a2a22 60%,#7a4a1e55 64%,#8a5a2a26 66%,#0000 71%);pointer-events:none;mix-blend-mode:multiply}
+.tally{display:inline-flex;gap:12px;vertical-align:middle}
+.tally svg{width:46px;height:30px;overflow:visible}
+.dood{position:absolute;opacity:.85}
+.ink{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;user-select:none}
+.ink-on .tx .ln,.ink-on .date i span{color:transparent}
+.ink-on .st::after,.ink-on .blot::after,.ink-on .dood,.ink-on .tally,.ink-on .pen{opacity:0!important}
+.fold{position:absolute;right:0;bottom:0;width:34px;height:34px;background:linear-gradient(225deg,#3b281a 0 50%,#e4dac3 50%,#d6c9ad);box-shadow:-2px -2px 4px #0002}
+.pen{position:absolute;color:#6b7078}
+/* flip leaf */
+.leaf{position:absolute;top:0;left:var(--pw);width:var(--pw);height:var(--ph);transform-style:preserve-3d;transform-origin:0 50%;z-index:5;will-change:transform}
+.leaf.back{left:0;transform-origin:100% 50%}
+.leaf>.pg{left:0!important;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.leaf>.pg.b{transform:rotateY(180deg)}
+.sh{position:absolute;inset:0;pointer-events:none;opacity:0;z-index:3}
+.pg.R .sh{background:linear-gradient(90deg,#00000059,#0000001a 45%,#ffffff14 80%,#0000000d)}
+.pg.L .sh,.pg.b .sh{background:linear-gradient(270deg,#00000059,#0000001a 45%,#ffffff14 80%,#0000000d)}
+.cast{position:absolute;top:0;bottom:0;width:var(--pw);pointer-events:none;z-index:4;opacity:0}
+.c{display:inline-block;transform:translateY(var(--y)) rotate(var(--r)) scale(var(--s));opacity:var(--o);font-weight:400}
+.spine{position:absolute;left:calc(var(--pw) - 14px);top:2%;bottom:2%;width:28px;z-index:6;pointer-events:none;background:repeating-linear-gradient(180deg,#0000 0 6px,#8f959e 6px 8px,#eef1f5 8px 10px,#9ea4ad 10px 12px,#5c6169 12px 13px,#0000 13px 22px);filter:drop-shadow(0 2px 1px #0009)}
+.nav{display:flex;gap:10px;justify-content:center;align-items:center;padding:12px 10px 26px;flex-wrap:wrap}
+.nav button{min-height:44px;min-width:44px;border:1px solid #d9c9ad55;background:#2a1d12cc;color:#ecdfc6;border-radius:22px;padding:0 18px;font-size:14px}
+.nav button:disabled{opacity:.35;cursor:default}
+.nav span{font:13px "Nanum Gothic Coding",monospace;color:#cdbda4;min-width:70px;text-align:center}
+.clickL,.clickR{position:absolute;top:0;bottom:0;width:22%;z-index:4;border:0;background:none;padding:0}
+.clickL{left:0;cursor:w-resize}.clickR{right:0;cursor:e-resize}
+footer{font-size:11px;color:#cdbda480;text-align:center;padding:0 16px 18px}
+
+/* single page on small screens */
+@media (max-width:760px){
+ :root{--pw:min(92vw,420px)}
+ .book{width:var(--pw);transform:none}
+ .book .pg.L{display:none}
+ .book .pg.R{left:0;border-radius:4px 6px 6px 4px}
+ .spine{left:-14px}
+ .leaf,.leaf.back{left:0;transform-origin:0 50%}
+ .cast{left:0!important}
+ .clickL,.clickR{width:30%}
+ .cover{transform:rotate(-1.4deg)}
+}
+</style>
+</head>
+<body>
+<header><p>2003년 4월, 별빛비디오 반납함 옆에 떨어져 있던 노트 한 권</p></header>
+<div class="stage">
+ <div class="desk" id="desk">
+  <button type="button" class="cover" id="cover" aria-label="노트 표지. 눌러서 펼치기">
+   <span class="coil" aria-hidden="true"></span>
+   <span class="label" aria-hidden="true"><b>NOTE</b><span>NO.<i></i></span><span>NAME<i></i></span></span>
+   <span class="price" aria-hidden="true">1,500</span>
+   <span class="scuff" aria-hidden="true"></span>
+  </button>
+  <p class="hint" id="hint">이름 칸이 비어 있다. …펼쳐 볼까?</p>
+  <div class="book" id="book" aria-live="polite">
+   <div id="pages"></div>
+   <div class="spine" aria-hidden="true"></div>
+   <button type="button" class="clickL" id="cL" aria-label="앞 장으로"></button>
+   <button type="button" class="clickR" id="cR" aria-label="다음 장으로"></button>
+  </div>
+ </div>
+</div>
+<div>
+ <nav class="nav" id="nav" hidden>
+  <button type="button" id="bPrev" aria-label="앞 장">◀ 앞 장</button>
+  <span id="pos"></span>
+  <button type="button" id="bNext" aria-label="다음 장">다음 장 ▶</button>
+  <button type="button" id="bClose">노트 덮기</button>
+ </nav>
+ <footer>제타 플롯 「RE:WIND」 홍보용으로 만든 창작 노트예요. 인물·글은 모두 지어낸 거예요.</footer>
+</div>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+/* tiny seeded random so handwriting wobble stays the same each visit */
+let seed=7;const rnd=()=>{seed=(seed*16807)%2147483647;return (seed-1)/2147483646};
+/* inline marks: ~~줄긋기~~  [[새까맣게 지움]]  {{위에 끼워 쓴 말|원래 말}} */
+const fmt=s=>esc(s).replace(/~~(.+?)~~/g,'<span class="st">$1</span>').replace(/\[\[(.+?)\]\]/g,'<span class="blot">$1</span>').replace(/\{\{(.+?)\|(.+?)\}\}/g,'<span class="ins"><i>$1</i>$2</span>');
+const jit=h=>('>'+h+'<').replace(/>([^<]*)</g,(m,t)=>'>'+t.replace(/&[a-z#0-9]+;|[^\s]/g,ch=>`<b class="c" style="--y:${((rnd()-.5)*2.2).toFixed(1)}px;--r:${((rnd()-.5)*4).toFixed(1)}deg;--s:${(.94+rnd()*.12).toFixed(2)};--o:${(.8+rnd()*.2).toFixed(2)}">${ch}</b>`)+'<').slice(1,-1);
+const ln=(t,c='')=>{const r=(rnd()-.5)*.9,x=(rnd()-.5)*6;return `<span class="ln ${c}" style="transform:translate(${x.toFixed(1)}px,${(rnd()*2-1).toFixed(1)}px) rotate(${r.toFixed(2)}deg)">${t?jit(fmt(t)):'&nbsp;'}</span>`};
+const L=(...a)=>a.map(x=>Array.isArray(x)?ln(x[0],x[1]):ln(x)).join('');
+const tally=n=>{let o='',k=0;while(k<n){const g=Math.min(5,n-k);let p='';for(let i=0;i<Math.min(4,g);i++)p+=`<path d="M${6+i*9} 3 L${4+i*9+(rnd()*2)} 27" stroke="#1f2b5c" stroke-width="2" stroke-linecap="round"/>`;if(g===5)p+=`<path d="M0 22 L42 8" stroke="#1f2b5c" stroke-width="2" stroke-linecap="round"/>`;o+=`<svg viewBox="0 0 46 30" aria-hidden="true">${p}</svg>`;k+=g}return `<span class="tally" role="img" aria-label="바를 정 ${n}번">${o}</span>`};
+const tape=(x,y,r,w=64)=>`<span class="tape" style="left:${x};top:${y};width:${w}px;transform:rotate(${r}deg)"></span>`;
+const cassette=`<svg viewBox="0 0 90 56" width="84" aria-hidden="true"><g fill="none" stroke="#1f2b5c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6 Q3 3 7 3 L84 4 Q87 4 87 8 L86 50 Q86 53 82 53 L8 52 Q4 52 4 48Z"/><path d="M14 12 L76 13 L75 30 L15 29Z"/><circle cx="30" cy="21" r="5.5"/><circle cx="60" cy="21" r="5.5"/><path d="M27 19 l6 4 M57 19 l6 4"/><path d="M24 52 L28 41 L62 41 L67 52"/><path d="M18 36 q8 -3 14 1 q6 3 12 -1"/></g></svg>`;
+const box=`<svg viewBox="0 0 70 80" width="62" aria-hidden="true"><g fill="none" stroke="#1f2b5c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 18 L58 16 L60 76 L9 77Z"/><path d="M10 18 Q34 4 58 16"/><path d="M20 30 L48 29"/><path d="M18 52 q8 4 16 0 t16 0"/></g><text x="34" y="66" text-anchor="middle" font-family="Nanum Pen Script" font-size="13" fill="#1f2b5c">반납함</text></svg>`;
+
+/* ---------- pages (index 0 = inside cover, left) ---------- */
+const P=[
+ {inner:1,h:`<div class="tx" style="top:38%">${L(['','sm'],['        주운 사람.',''],['        그냥 반납함에 넣어.',''],['        읽지 말고.',''],['',''],['                      (읽었으면 잊어)','sm'])}</div>`},
+ {d:'2003. 1. 4',h:L('오늘부터 이딴 거 안 써.','생각도 안 할 거야.','','...라고 쓰고 있는 게 웃기네.','','버디버디 탈퇴하려다가 말았어.','탈퇴하면 대화 기록 다 날아간다길래.','그래서 안 한 건 아니고.',['그냥 귀찮아서.','sm'],'','','사장님이 요즘 왜 더 말이 없냐고 하더라.','원래 없었는데.')},
+ {d:'1. 23',h:L(['보낼 거 아니야.','dark'],'','~~잘 지내냐~~','~~잘 지내?~~','~~야~~','~~그날 내가 한 말~~','','[[그때 그거 사실은 내가]]','','','이 정도도 못 보내는 게','진짜 웃기다.','','')+`<span class="att" style="width:48%;left:36%;top:calc(var(--lh)*14);transform:rotate(5deg)">${tape('-14px','-8px',-12,52)}<span class="tk"><span><b>단성극장</b>2002. 11. 30 (토)<br>19:40 · 5관<br><span class="seat">G열 11</span> <span class="seat">G열 12</span></span><span>입장권</span></span></span>`},
+ {d:'1. 24',h:L('어제 그 표 버리려다가 여기 붙였어.','버리는 거랑 똑같으니까.','','그날 팝콘 반 넘게 쏟았잖아.','쏟고 나서 웃던 얼굴이','...','','왜 이런 것만 기억나냐.','','','')},
+ {d:'2. 2',h:L('동네 서점 앞 지나갔어.','일부러 간 거 아니야. 버스가 그쪽으로 가.','','머리 잘랐더라. 단발.','{{어울려서|안 어울린다고}} 하려다가 말았어.','','~~어울려서~~','','')+`<span class="dood" style="right:9%;bottom:12%;transform:rotate(-6deg)">${box}</span>`},
+ {d:'2. 14',h:L('가게에 초콜릿 들고 온 애들 많더라.','한솔이는 세 개 받았고 난 0개.','상관없어.','','작년엔 한 개였는데.',['그 한 개면 됐는데.','dark'],'','','','한솔이가 하나 줬어. 남는다고.','안 먹었어.',['(먹었어)','sm'])},
+ {d:'3. 2',h:L('연체료 장부에 또 그 이름.','3,500원.','그냥 내 돈으로 메웠어.','','장부 지저분한 게 싫어서 그런 거야.','그게 다야.')+`<span class="att" style="width:46%;left:30%;top:calc(var(--lh)*8);transform:rotate(-3deg)">${tape('34%','-9px',3,58)}<span class="rcpt"><b>별빛비디오</b>2003-03-02 23:41<hr><span class="r"><span>연체료 (3일)</span><span>3,500</span></span><span class="r"><span>받은 금액</span><span>3,500</span></span><hr><span class="r"><span>담당</span><span>정한결</span></span><small>되감지 않고 반납 시 500원</small></span></span>`},
+ {d:'3. 9',h:L('대화창 연 거',' '+'','','닫은 거','','','','','','같은 숫자라 다행이야.',['다행인가.','sm']).replace('<span class="ln "','<span class="ln "')+`<span class="att" style="left:12%;top:calc(var(--lh)*1.15);filter:none">${tally(17)}</span><span class="att" style="left:12%;top:calc(var(--lh)*4.15);filter:none">${tally(17)}</span><span class="ring" style="right:-36px;bottom:16%"></span>`},
+ {d:'3. 12',h:L('레코드B 앞에서 한솔이랑 웃는 거 봤어.','','똑같은 얼굴인데','왜 쟤한테는 그렇게 웃어.','','...상관없어. 진짜로.','','','',['상관있어.','sm'])},
+ {d:'3. 15',h:L('보고 싶다던 거 신작 들어왔어.','하나 빼 뒀어. 예약 들어온 척하고.','','안 오면 그냥 내가 볼 거야.',['아마 안 보겠지만.','sm'])+`<span class="att" style="width:40%;right:6%;top:calc(var(--lh)*7);transform:rotate(4deg)"><span class="pi">예약<br><u>신작</u> 1개<br>이름 :<br>        <small style="font-size:18px">(빼 둠)</small></span></span>`},
+ {d:'3. 18',h:L('"잘했네."','','그 말 한 번만 더 듣고 싶어.','다른 놈한테 하는 거 말고.',['나한테만.','dark'],'','','한솔이한테 그 말 하는 거 들으면','진짜 돌 거 같아.','','이딴 생각 하는 것도','진짜 별로야.')},
+ {d:'3. 21',h:L(['보내지 않은 답장','dark'],'','그때 한 말','~~그거 진심 아니었어~~','[[진심 아니었는데 네가]]','[[너무 쉽게 믿어서]]','','...','','결국 또 못 썼어.')+`<span class="ring" style="left:-50px;top:-40px;transform:scale(.9)"></span>`},
+ {d:'3. 30',h:L('그 얼굴로 웃지 말라고 했는데','오늘도 웃더라.','','짜증 나.','','근데 오늘 하루 중에','그게 제일 괜찮았어.')+`<span class="dood" style="right:12%;bottom:14%;transform:rotate(8deg)">${cassette}</span>`},
+ {d:'4. 12',h:L('한솔이가 물어보더라. 아직이냐고.','아니라고 했어.','','쟤는 내가 거짓말하면','귀 빨개지는 거 알아.','같은 얼굴이니까.','','','',['되감기 금지.','pen'],['반납은 제때.','pen'],['연체료 깎아 달라는 말 X','pen'])},
+ {d:'4. 21',h:L('내일은 그냥 말 걸어 볼까.','','"반납 늦었어" 말고','다른 거.','','',''),fold:1},
+ {h:''},
+ {h:''},
+ {inner:1,h:`<span class="pen" style="left:14%;bottom:12%;font:400 18px 'Nanum Pen Script',cursive;transform:rotate(-4deg)">셔터 02:00 · 열쇠 사장님</span>`}
+];
+const INK=new Set(window.__NOINK?[]:[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,17]);
+const pageHTML=(i,side,cls='')=>{const p=P[i];if(!p)return `<div class="pg ${side} ${cls}" aria-hidden="true"><div class="paper" style="background:#2a3647"></div><span class="sh"></span></div>`;seed=101+i*37;
+ return `<div class="pg ${side} ${cls}${INK.has(i)?' ink-on':''}" role="group" aria-label="${p.d?esc(p.d)+' 일기':'노트 '+(i+1)+'쪽'}"><div class="paper"></div>${INK.has(i)?`<img class="ink" src="ink/p${i}.webp" alt="" aria-hidden="true" draggable="false">`:''}<span class="holes" aria-hidden="true"></span>${p.inner?'':`<span class="date">DATE<i>${p.d?`<span>${esc(p.d)}</span>`:''}</i></span>`}${p.inner?p.h:`<div class="tx">${p.h}</div>`}${p.fold?'<span class="fold" aria-hidden="true"></span>':''}<span class="sh"></span><span class="pgn" aria-hidden="true">${i||''}</span></div>`};
+
+const small=()=>matchMedia('(max-width:760px)').matches;
+let sp=0,busy=false; /* desktop: spread index → pages 2sp,2sp+1. mobile: sp = page index */
+const maxSp=()=>small()?P.length-1:Math.ceil(P.length/2)-1;
+const draw=()=>{const s=small();$('pages').innerHTML=s?pageHTML(sp,'R'):pageHTML(2*sp,'L')+pageHTML(2*sp+1,'R');
+ $('bPrev').disabled=sp<=0;$('bNext').disabled=sp>=maxSp();
+ $('pos').textContent=s?`${sp+1} / ${P.length}`:`${2*sp+1}–${2*sp+2} / ${P.length}`};
+const flip=async dir=>{if(busy)return;const s=small(),nx=sp+dir;if(nx<0||nx>maxSp())return;
+ const red=matchMedia('(prefers-reduced-motion:reduce)').matches;if(red||!Element.prototype.animate){sp=nx;draw();return}
+ busy=true;const lf=document.createElement('div');let from,to;
+ if(s){if(dir>0){lf.className='leaf';lf.innerHTML=pageHTML(sp,'R')+pageHTML(nx,'R','b');$('pages').innerHTML=pageHTML(nx,'R');from=0;to=-180}
+  else{lf.className='leaf';lf.innerHTML=pageHTML(nx,'R')+pageHTML(sp,'R','b');$('pages').innerHTML=pageHTML(sp,'R');from=-180;to=0}}
+ else if(dir>0){lf.className='leaf';lf.innerHTML=pageHTML(2*sp+1,'R')+pageHTML(2*nx,'R','b');$('pages').innerHTML=pageHTML(2*sp,'L')+pageHTML(2*nx+1,'R');from=0;to=-180}
+ else{lf.className='leaf back';lf.innerHTML=pageHTML(2*sp,'L')+pageHTML(2*nx+1,'R','b');$('pages').innerHTML=pageHTML(2*nx,'L')+pageHTML(2*sp+1,'R');from=0;to=180}
+ lf.style.transform=`rotateY(${from}deg)`;$('book').appendChild(lf);
+ const D=950,E='cubic-bezier(.42,.08,.24,1)';const fr=lf.children[0].querySelector('.sh'),bk=lf.children[1].querySelector('.sh');
+ const fwd=Math.abs(to)>Math.abs(from);
+ const A=[lf.animate([{transform:`rotateY(${from}deg)`},{transform:`rotateY(${(from+to)/2}deg) translateZ(8px)`,offset:.5},{transform:`rotateY(${to}deg)`}],{duration:D,easing:E,fill:'forwards'}),
+  fr.animate(fwd?[{opacity:0},{opacity:.9,offset:.48},{opacity:.9}]:[{opacity:.9},{opacity:.9,offset:.52},{opacity:0}],{duration:D,easing:E,fill:'forwards'}),
+  bk.animate(fwd?[{opacity:.9},{opacity:.9,offset:.52},{opacity:0}]:[{opacity:0},{opacity:.9,offset:.48},{opacity:.9}],{duration:D,easing:E,fill:'forwards'})];
+ const under=$('pages').querySelector(dir>0?'.pg.R':(s?'.pg.R':'.pg.L'));if(under){const u=under.querySelector('.sh');if(u)A.push(u.animate([{opacity:.7},{opacity:.35,offset:.5},{opacity:0}],{duration:D,easing:E,fill:'forwards'}))}
+ await Promise.race([Promise.all(A.map(a=>a.finished)).catch(()=>{}),new Promise(r=>setTimeout(r,D+400))]);
+ lf.remove();sp=nx;busy=false;draw()};
+/* mobile back-flip: start folded, unfold onto current */
+try{document.fonts&&document.fonts.load('30px "Nanum Pen Script"').then(()=>{if($('book').classList.contains('on'))draw()})}catch(e){}
+const open=o=>{$('cover').hidden=o;$('hint').hidden=o;$('book').classList.toggle('on',o);$('nav').hidden=!o;if(o){sp=0;draw();$('bNext').focus()}else $('cover').focus()};
+$('cover').addEventListener('click',()=>open(true));$('bClose').addEventListener('click',()=>open(false));
+$('bNext').addEventListener('click',()=>flip(1));$('bPrev').addEventListener('click',()=>flip(-1));
+$('cR').addEventListener('click',()=>flip(1));$('cL').addEventListener('click',()=>flip(-1));
+addEventListener('keydown',e=>{if($('book').classList.contains('on')){if(e.key==='ArrowRight')flip(1);if(e.key==='ArrowLeft')flip(-1);if(e.key==='Escape')open(false)}});
+let tx0=null;$('book').addEventListener('touchstart',e=>{tx0=e.touches[0].clientX},{passive:true});$('book').addEventListener('touchend',e=>{if(tx0==null)return;const d=e.changedTouches[0].clientX-tx0;if(Math.abs(d)>50)flip(d<0?1:-1);tx0=null});
+let lastS=small();addEventListener('resize',()=>{const s=small();if(s!==lastS){sp=s?Math.min(2*sp,P.length-1):Math.floor(sp/2);lastS=s;if($('book').classList.contains('on'))draw()}});
+window.__pageHTML=pageHTML;window.__P=P;
+}
+</script>
+</body>
+</html>
